@@ -7,7 +7,7 @@ middle_name:
 last_name: Kim
 
 contact_note: >
-  Feel free to reach out via email or LinkedIn.
+  Feel free to reach out via email.
 
 description: >
   Personal website of Wonjoong Kim,
@@ -108,10 +108,10 @@ footer_fixed: true
 search_enabled: false
 socials_in_search: true
 posts_in_search: true
-bib_search: true
+bib_search: false # turn on once there are enough papers to search
 
 # Dimensions
-max_width: 930px
+max_width: 820px
 
 # -----------------------------------------------------------------------------
 # Open Graph & Schema.org
@@ -547,7 +547,7 @@ third_party_libraries:
     version: "5.5.0"
   google_fonts:
     url:
-      fonts: "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"
+      fonts: "https://fonts.googleapis.com/css?family=Inter:400,500,600,700|Material+Icons&display=swap"
   highlightjs:
     integrity:
       css:

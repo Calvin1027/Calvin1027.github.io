@@ -1,0 +1,25 @@
+# News shown on the About page, grouped by semester (newest first).
+# Each item is Markdown, so links can be added later, e.g. [PGPU-Ensemble](/projects/pgpu-ensemble/).
+# Add a new group at the top for a new semester (e.g., Spring 2027).
+#
+# Style: wrap results (awards, selections) and method names in **...**. They render bold in the accent blue.
+# Do not start an item with * (YAML reads it as an alias). Start with a word, e.g. "Won the **Grand Prize** ...".
+# For a line break inside one item, use <br>. For a new bullet, add another "- " line at the same indent.
+
+- period: Fall 2026
+  items:
+    - Working on a sole-author research project on statistical testing for tabular foundation models, presented as a poster at the 2026 Fall Conference of the Korean Statistical Society (KSS).
+    - Working on a co-first-author group research project on synthetic data generation for tabular data.
+
+- period: Spring 2026
+  items:
+    - Selected as a **Top 10 finalist** in the AI track of the Hanwha Life Future Finance Talent Competition.
+    - Developed **PGPU-Ensemble**, a novel ensemble method for insurance fraud detection.
+
+- period: Fall 2025
+  items:
+    - Won the **Grand Prize** (Minister of Science and ICT Award) in the AI Data Analysis track of the 2025 BigContest, the 13th AI & Data Competition.
+
+- period: Undergraduate
+  items:
+    - Won the **Top Excellence Award** in the Library Big Data and Ideas track of the 2024 Library Data Utilization Contest, hosted by the National Library of Korea.

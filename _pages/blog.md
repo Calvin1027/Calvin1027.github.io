@@ -3,7 +3,7 @@ layout: default
 permalink: /blog/
 title: blog
 nav: true
-nav_order: 1
+nav_order: 3
 pagination:
   enabled: true
   collection: posts
@@ -99,6 +99,10 @@ pagination:
     </div>
     <hr>
 
+{% endif %}
+
+{% if site.posts.size == 0 %}
+  <p class="text-muted">Posts are coming soon.</p>
 {% endif %}
 
   <ul class="post-list">

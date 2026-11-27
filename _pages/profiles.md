@@ -1,9 +1,10 @@
 ---
+published: false # hidden for now (Phase 1); remove this line to restore the page
 layout: profiles
 permalink: /people/
 title: people
 description: members of the lab or group
-nav: true
+nav: false
 nav_order: 7
 
 profiles:

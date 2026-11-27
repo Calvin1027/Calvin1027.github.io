@@ -1,9 +1,10 @@
 ---
+published: false # hidden for now (Phase 1); remove this line to restore the page
 layout: page
 permalink: /teaching/
 title: teaching
 description: Course materials, schedules, and resources for classes taught.
-nav: true
+nav: false
 nav_order: 6
 calendar: true
 ---

@@ -1,9 +1,10 @@
 ---
+published: false # hidden for now (Phase 1); remove this line to restore the page
 layout: page
 permalink: /repositories/
 title: repositories
 description: Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories.
-nav: true
+nav: false
 nav_order: 4
 ---
 

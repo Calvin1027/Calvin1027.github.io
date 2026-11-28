@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Paper Review: TabSWIFT, an Efficient Tabular Foundation Model with Row-Wise Attention"
+title: "Paper Review: TabSWIFT (ICML 2026 Spotlight)"
 date: 2026-11-19
 description: Notes from my Advanced Deep Learning paper presentation on TabSWIFT (ICML 2026 Spotlight).
 tags: [tabular-foundation-models, paper-review]

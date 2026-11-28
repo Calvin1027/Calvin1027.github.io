@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Paper Review: TACO, End-to-End Compression for Tabular Foundation Models"
+title: "Paper Review: TACO (ICML 2026 Spotlight)"
 date: 2026-10-15
 description: Notes from my Advanced Deep Learning paper presentation on TACO (ICML 2026 Spotlight).
 tags: [tabular-foundation-models, paper-review]
